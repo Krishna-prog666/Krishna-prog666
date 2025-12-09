@@ -17,7 +17,7 @@
 
 ###
 
-<h1 align="center">hey developers 👋</h1>
+<h1 align="center">hey Developers 👋</h1>
 
 ###
 
